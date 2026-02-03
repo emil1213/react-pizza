@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+.pizzacart button {
+  position: absolute;
+  bottom: 10px;
+}
+
+.thumb {
+  width: 50px
+}
